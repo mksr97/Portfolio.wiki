@@ -11,3 +11,7 @@ The 2023 season marked a chassis switch in GFR. The team was committed to design
 I was in contact with most vendors to sponsor or purchase materials for the car mold and the chassis itself including tooling foam, carbon fiber, and misc materials. Based on visual performance, I developed a procedure and cure cycle for the newly acquired tooling carbon.
 
 # Composites development
+
+To prove chassis structural integrity and that it's built according to rules, all teams must submit an SES(Structurla Equivalency Sheet) an excel file that note all design choices and materials related to chassis and critical attachments.
+
+As a composites lead I was tasked to developed a composite layup and organisation of chassis in 2023 season. I ran a MATLAB script to narrow down materials and then conducted a physical testing to prove structural equivalency of the designed lamiante. I used instron pripriatory DAQ software to get the panel performance data and make a decision about using laminate in various zones. 
