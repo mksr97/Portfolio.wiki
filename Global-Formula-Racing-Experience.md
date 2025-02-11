@@ -15,3 +15,4 @@ I was in contact with most vendors to sponsor or purchase materials for the car 
 To prove chassis structural integrity and that it's built according to rules, all teams must submit an SES(Structurla Equivalency Sheet) an excel file that note all design choices and materials related to chassis and critical attachments.
 
 As a composites lead I was tasked to developed a composite layup and organisation of chassis in 2023 season. I ran a MATLAB script to narrow down materials and then conducted a physical testing to prove structural equivalency of the designed lamiante. I used instron pripriatory DAQ software to get the panel performance data and make a decision about using laminate in various zones. 
+![](https://github.com/mksr97/Portfolio/blob/main/photo_5285507585228797402_y.jpg)
